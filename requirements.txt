@@ -1,0 +1,10 @@
+streamlit
+scikit-learn
+pandas
+matplotlib
+seaborn
+wikipedia
+joblib
+numpy
+googlesearch-python
+requests
