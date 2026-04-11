@@ -191,6 +191,7 @@ def inject_custom_css():
         font-size: 1.1rem;
         max-width: 500px;
         margin: 0 auto 2.5rem auto;
+        text-align: center;
     }
 
     .fade-in {
@@ -209,8 +210,8 @@ def render_hero():
     st.markdown("""
     <div class="hero-box fade-in">
         <div class="eyebrow">Neural Verification Engine</div>
-        <h1 class="hero-title">Decode the<br><em>Truth</em> from Noise.</h1>
-        <p class="hero-sub">Enterprise-grade misinformation analysis powered by Hybrid ML & Real-time Web Intelligence.</p>
+        <h1 class="hero-title">AI<br><em>Powered</em> Fake News Detector.</h1>
+        <p class="hero-sub">    A three-layer hybrid ML system combining Naive Bayes classification, rule-based logic, and live web verification to classify news as Real,Fake, or Uncertain.</p>
     </div>
     """, unsafe_allow_html=True)
 
